@@ -416,6 +416,12 @@ class TestMetadataAndBackwardsCompatibility(unittest.TestCase):
         self.assertEqual(collect_keys(strings), collect_keys(en))
         self.assertEqual(collect_keys(strings), collect_keys(de))
 
+        # Hassfest rejects hardcoded URLs inside translation files
+        for name, content in (("strings.json", strings), ("en.json", en), ("de.json", de)):
+            serialized = json.dumps(content)
+            self.assertNotIn("http://", serialized, f"Found URL in {name}")
+            self.assertNotIn("https://", serialized, f"Found URL in {name}")
+
     def test_legacy_sensor_unique_id_keys_preserved(self) -> None:
         """All 9 v1.0.x sensor keys must remain intact to preserve history."""
         legacy_keys = {

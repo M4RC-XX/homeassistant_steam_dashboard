@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Steam Dashboard einrichten",
-        "description": "Gib deine 64-Bit Steam ID, deine Steam-Profil-URL (oder deinen Custom-Namen) sowie deinen Steam Web API Key ein.\n\n[Hier kannst du einen Steam Web API Key erstellen](https://steamcommunity.com/dev/apikey)",
+        "description": "Gib deine 64-Bit Steam ID, deine Steam-Profil-URL (oder deinen Custom-Namen) sowie deinen Steam Web API Key ein.\n\n[Hier kannst du einen Steam Web API Key erstellen]({api_key_url})",
         "data": {
           "steam_id": "Steam ID64, Profil-URL oder Custom-Name",
           "api_key": "Steam Web API Key"

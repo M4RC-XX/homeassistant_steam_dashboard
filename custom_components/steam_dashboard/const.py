@@ -16,6 +16,7 @@ DEFAULT_INCLUDE_FREE_GAMES = True
 API_BASE_URL = "https://api.steampowered.com"
 API_TIMEOUT_SECONDS = 15
 
+STEAM_API_KEY_URL = "https://steamcommunity.com/dev/apikey"
 STEAM_PROFILE_URL = "https://steamcommunity.com/profiles/{steam_id}"
 STEAM_GAME_STORE_URL = "https://store.steampowered.com/app/{game_id}"
 STEAM_GAME_COVER_URL = (

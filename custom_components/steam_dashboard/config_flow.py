@@ -35,6 +35,7 @@ from .const import (
     DOMAIN,
     MAX_SCAN_INTERVAL,
     MIN_SCAN_INTERVAL,
+    STEAM_API_KEY_URL,
 )
 from .steam_api import (
     SteamAPIClient,
@@ -168,6 +169,7 @@ class SteamDashboardConfigFlow(ConfigFlow, domain=DOMAIN):
         return self.async_show_form(
             step_id="user",
             data_schema=self.add_suggested_values_to_schema(USER_SCHEMA, user_input),
+            description_placeholders={"api_key_url": STEAM_API_KEY_URL},
             errors=errors,
         )
 

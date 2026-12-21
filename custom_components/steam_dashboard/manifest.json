@@ -1,6 +1,7 @@
 {
   "domain": "steam_dashboard",
   "name": "Steam Dashboard",
+  "categories": ["media_entertainment.gaming"],
   "codeowners": ["@M4RC-XX"],
   "config_flow": true,
   "dependencies": [],
