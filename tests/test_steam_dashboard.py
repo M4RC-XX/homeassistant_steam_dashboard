@@ -389,6 +389,8 @@ class TestMetadataAndBackwardsCompatibility(unittest.TestCase):
 
         self.assertEqual(hacs["name"], "Steam Dashboard")
         self.assertNotIn("iot_class", hacs)
+        self.assertTrue(hacs["zip_release"])
+        self.assertEqual(hacs["filename"], "steam_dashboard.zip")
         self.assertEqual(manifest["domain"], "steam_dashboard")
         self.assertEqual(manifest["iot_class"], "cloud_polling")
         self.assertEqual(manifest["integration_type"], "service")

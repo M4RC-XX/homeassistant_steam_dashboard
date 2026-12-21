@@ -1,14 +1,16 @@
 [![Version](https://img.shields.io/github/v/release/M4RC-XX/homeassistant_steam_dashboard?style=for-the-badge)](https://github.com/M4RC-XX/homeassistant_steam_dashboard/releases)
-[![Stars](https://img.shields.io/github/stars/M4RC-XX/homeassistant_steam_dashboard?style=for-the-badge)](https://github.com/M4RC-XX/homeassistant_steam_dashboard/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/M4RC-XX/homeassistant_steam_dashboard/total?style=for-the-badge)](https://github.com/M4RC-XX/homeassistant_steam_dashboard/releases)
 [![Contributors](https://img.shields.io/github/contributors/M4RC-XX/homeassistant_steam_dashboard?style=for-the-badge)](https://github.com/M4RC-XX/homeassistant_steam_dashboard/graphs/contributors)
-[![HACS](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://hacs.xyz/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+[![Validate](https://img.shields.io/github/actions/workflow/status/M4RC-XX/homeassistant_steam_dashboard/validate.yml?style=for-the-badge&label=Validate)](https://github.com/M4RC-XX/homeassistant_steam_dashboard/actions/workflows/validate.yml)
 <br>
 <p align="center">
   <img src="images/logo.png" width="100" height="100" alt="Steam Dashboard Logo">
 </p>
 
 # Steam Dashboard Integration for Home Assistant
+
+[![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 > [!TIP]
 > **Deutschsprachige Anleitung:** Eine deutsche Version dieser Dokumentation findest du [weiter unten](#-deutsche-anleitung).

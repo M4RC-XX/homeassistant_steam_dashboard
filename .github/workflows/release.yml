@@ -1,0 +1,27 @@
+name: Build Release Archive
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build-zip:
+    name: Package and upload steam_dashboard.zip
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Create HACS zip release archive
+        run: |
+          cd custom_components/steam_dashboard
+          zip -r ../../steam_dashboard.zip .
+
+      - name: Upload archive to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "${{ github.event.release.tag_name }}" steam_dashboard.zip --clobber
