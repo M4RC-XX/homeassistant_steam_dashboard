@@ -1,5 +1,5 @@
 {
-  "name": "Steam Dashbaord",
-  "render_readme": true,
-  "iot_class": "Cloud Polling"
+  "name": "Steam Dashboard",
+  "homeassistant": "2026.3.0",
+  "render_readme": true
 }

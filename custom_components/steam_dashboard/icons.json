@@ -1,0 +1,68 @@
+{
+  "entity": {
+    "sensor": {
+      "status": {
+        "default": "mdi:steam",
+        "state": {
+          "playing": "mdi:gamepad-variant",
+          "online": "mdi:account-check",
+          "offline": "mdi:account-off",
+          "busy": "mdi:minus-circle",
+          "away": "mdi:clock-outline",
+          "snooze": "mdi:sleep",
+          "looking_to_trade": "mdi:swap-horizontal",
+          "looking_to_play": "mdi:controller",
+          "private": "mdi:lock"
+        }
+      },
+      "current_game": {
+        "default": "mdi:gamepad-variant"
+      },
+      "level": {
+        "default": "mdi:chevron-triple-up"
+      },
+      "game_count": {
+        "default": "mdi:controller-classic"
+      },
+      "playtime_total": {
+        "default": "mdi:clock-outline"
+      },
+      "playtime_2weeks": {
+        "default": "mdi:clock-fast"
+      },
+      "friends_count": {
+        "default": "mdi:account-group"
+      },
+      "ban_status": {
+        "default": "mdi:gavel",
+        "state": {
+          "clean": "mdi:shield-check",
+          "banned": "mdi:gavel"
+        }
+      },
+      "last_logoff": {
+        "default": "mdi:history"
+      },
+      "time_created": {
+        "default": "mdi:calendar-star"
+      }
+    },
+    "binary_sensor": {
+      "ban_problem": {
+        "default": "mdi:shield-check",
+        "state": {
+          "on": "mdi:gavel",
+          "off": "mdi:shield-check"
+        }
+      }
+    },
+    "image": {
+      "avatar": {
+        "default": "mdi:account-circle"
+      },
+      "current_game_cover": {
+        "default": "mdi:image-area"
+      }
+    }
+  }
+}

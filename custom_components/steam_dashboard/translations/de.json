@@ -3,21 +3,113 @@
     "step": {
       "user": {
         "title": "Steam Dashboard einrichten",
-        "description": "Bitte gib deine 64-Bit Steam ID und deinen Web API Key ein.\n\n[Hier kannst du einen Steam API Key erstellen](https://steamcommunity.com/dev/apikey)\n\nTipp: Um deine Steam ID64 herauszufinden, kannst du Tools wie steamid.io nutzen.",
+        "description": "Gib deine 64-Bit Steam ID, deine Steam-Profil-URL (oder deinen Custom-Namen) sowie deinen Steam Web API Key ein.\n\n[Hier kannst du einen Steam Web API Key erstellen](https://steamcommunity.com/dev/apikey)",
         "data": {
-          "steam_id": "Steam ID (64-Bit)",
+          "steam_id": "Steam ID64, Profil-URL oder Custom-Name",
           "api_key": "Steam Web API Key"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Steam Dashboard erneut authentifizieren",
+        "description": "Der Steam Web API Key für die Steam ID `{steam_id}` ist nicht mehr gültig. Bitte gib einen neuen API Key ein.",
+        "data": {
+          "api_key": "Steam Web API Key"
+        }
+      },
+      "reconfigure": {
+        "title": "Steam Dashboard neu konfigurieren",
+        "description": "Aktualisiere das Steam-Profil oder den Web API Key. Lasse das API-Key-Feld leer, um den aktuellen Schlüssel beizubehalten.",
+        "data": {
+          "steam_id": "Steam ID64, Profil-URL oder Custom-Name",
+          "api_key": "Neuer Steam Web API Key (optional)"
         }
       }
     },
     "error": {
-      "invalid_steam_id": "Die Steam ID muss aus exakt 17 Ziffern bestehen.",
-      "cannot_connect": "Verbindung zu Steam fehlgeschlagen.",
-      "invalid_auth": "Der API Key ist ungültig.",
+      "invalid_steam_id": "Bitte gib eine gültige 17-stellige Steam ID64, eine Steam-Profil-URL oder einen Custom-Namen ein.",
+      "steam_id_not_found": "Für die angegebene ID oder den Custom-Namen wurde kein Steam-Profil gefunden.",
+      "cannot_connect": "Verbindung zur Steam Web API fehlgeschlagen.",
+      "invalid_auth": "Der Steam Web API Key ist ungültig.",
       "unknown": "Ein unerwarteter Fehler ist aufgetreten."
     },
     "abort": {
-      "already_configured": "Dieses Steam-Profil ist bereits konfiguriert."
+      "already_configured": "Dieses Steam-Profil ist bereits konfiguriert.",
+      "reauth_successful": "Erneute Authentifizierung erfolgreich.",
+      "reconfigure_successful": "Konfiguration wurde erfolgreich aktualisiert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Steam Dashboard Optionen",
+        "description": "Passe das Abrufintervall und die Spielstatistik-Optionen an.",
+        "data": {
+          "scan_interval": "Abrufintervall (Sekunden)",
+          "include_free_games": "Gespielte Free-to-Play-Spiele bei Anzahl und Spielzeit einbeziehen"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "offline": "Offline",
+          "online": "Online",
+          "busy": "Beschäftigt",
+          "away": "Abwesend",
+          "snooze": "Schlummern",
+          "looking_to_trade": "Möchte handeln",
+          "looking_to_play": "Möchte spielen",
+          "playing": "Spielt",
+          "private": "Privat"
+        }
+      },
+      "current_game": {
+        "name": "Aktuelles Spiel"
+      },
+      "level": {
+        "name": "Level"
+      },
+      "game_count": {
+        "name": "Spiele"
+      },
+      "playtime_total": {
+        "name": "Spielzeit Gesamt"
+      },
+      "playtime_2weeks": {
+        "name": "Spielzeit (Letzte 2 Wochen)"
+      },
+      "friends_count": {
+        "name": "Freunde"
+      },
+      "ban_status": {
+        "name": "Bann-Status",
+        "state": {
+          "clean": "Sauber",
+          "banned": "Gebannt"
+        }
+      },
+      "last_logoff": {
+        "name": "Zuletzt online"
+      },
+      "time_created": {
+        "name": "Account erstellt am"
+      }
+    },
+    "binary_sensor": {
+      "ban_problem": {
+        "name": "Account-Bann"
+      }
+    },
+    "image": {
+      "avatar": {
+        "name": "Avatar"
+      },
+      "current_game_cover": {
+        "name": "Aktuelles Spiel-Cover"
+      }
     }
   }
 }

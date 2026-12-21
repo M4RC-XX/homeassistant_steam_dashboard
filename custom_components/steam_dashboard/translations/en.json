@@ -3,21 +3,113 @@
     "step": {
       "user": {
         "title": "Set up Steam Dashboard",
-        "description": "Please enter your 64-Bit Steam ID and your Web API Key.\n\n[You can create a Steam API Key here](https://steamcommunity.com/dev/apikey)\n\nTip: You can use tools like steamid.io to find your Steam ID64.",
+        "description": "Enter your 64-bit Steam ID, custom Steam profile URL (or vanity name), and your Steam Web API key.\n\n[Create a Steam Web API key here](https://steamcommunity.com/dev/apikey)",
         "data": {
-          "steam_id": "Steam ID (64-Bit)",
+          "steam_id": "Steam ID64, Profile URL, or Custom Name",
           "api_key": "Steam Web API Key"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reauthenticate Steam Dashboard",
+        "description": "The Steam Web API key for Steam ID `{steam_id}` is no longer valid. Please enter a new API key.",
+        "data": {
+          "api_key": "Steam Web API Key"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Steam Dashboard",
+        "description": "Update the Steam profile or Web API key. Leave the API key empty to keep the current key.",
+        "data": {
+          "steam_id": "Steam ID64, Profile URL, or Custom Name",
+          "api_key": "New Steam Web API Key (optional)"
         }
       }
     },
     "error": {
-      "invalid_steam_id": "The Steam ID must consist of exactly 17 digits.",
-      "cannot_connect": "Failed to connect to Steam.",
-      "invalid_auth": "Invalid API Key.",
+      "invalid_steam_id": "Please enter a valid 17-digit Steam ID64, Steam profile URL, or custom vanity name.",
+      "steam_id_not_found": "No Steam profile was found for the entered ID or custom name.",
+      "cannot_connect": "Failed to connect to the Steam Web API.",
+      "invalid_auth": "Invalid Steam Web API key.",
       "unknown": "An unexpected error occurred."
     },
     "abort": {
-      "already_configured": "This Steam profile is already configured."
+      "already_configured": "This Steam profile is already configured.",
+      "reauth_successful": "Reauthentication was successful.",
+      "reconfigure_successful": "Configuration was updated successfully."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Steam Dashboard Options",
+        "description": "Adjust polling interval and game statistics settings.",
+        "data": {
+          "scan_interval": "Update interval (seconds)",
+          "include_free_games": "Include played free-to-play games in count and playtime"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "offline": "Offline",
+          "online": "Online",
+          "busy": "Busy",
+          "away": "Away",
+          "snooze": "Snooze",
+          "looking_to_trade": "Looking to trade",
+          "looking_to_play": "Looking to play",
+          "playing": "Playing",
+          "private": "Private"
+        }
+      },
+      "current_game": {
+        "name": "Current game"
+      },
+      "level": {
+        "name": "Level"
+      },
+      "game_count": {
+        "name": "Owned games"
+      },
+      "playtime_total": {
+        "name": "Total playtime"
+      },
+      "playtime_2weeks": {
+        "name": "Recent playtime (2 weeks)"
+      },
+      "friends_count": {
+        "name": "Friends"
+      },
+      "ban_status": {
+        "name": "Ban status",
+        "state": {
+          "clean": "Clean",
+          "banned": "Banned"
+        }
+      },
+      "last_logoff": {
+        "name": "Last online"
+      },
+      "time_created": {
+        "name": "Account created"
+      }
+    },
+    "binary_sensor": {
+      "ban_problem": {
+        "name": "Account ban"
+      }
+    },
+    "image": {
+      "avatar": {
+        "name": "Avatar"
+      },
+      "current_game_cover": {
+        "name": "Current game cover"
+      }
     }
   }
 }
