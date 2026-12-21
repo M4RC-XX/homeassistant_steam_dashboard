@@ -95,7 +95,7 @@ Du benötigst einen kostenlosen **Steam Web API Key** ([hier erstellen](https://
 3. Über **Konfigurieren** lassen sich das Abrufintervall (Standard: 300 Sekunden) und die Einbeziehung von Free-to-Play-Spielen jederzeit anpassen. Über das Menü der Integration kannst du den API-Key außerdem neu konfigurieren, ohne die Integration löschen zu müssen.
 
 ### Hinweis zum Update von v1.0.x
-Bestehende Installationen werden beim Update automatisch und **ohne Datenverlust** migriert: Alle bestehenden `unique_id`s, Entitäts-IDs und die bisherige Historie bleiben erhalten und werden automatisch unter einem gemeinsamen Steam-Gerät gruppiert. Die Sensoren *Status* und *Bann-Status* verwenden ab v1.1.0 sprachunabhängige Enum-Zustände (`online`, `playing`, `clean`, `banned`, …), die Home Assistant automatisch in der eingestellten Sprache anzeigt; das aktuell gespielte Spiel steht zusätzlich als eigener Sensor **Aktuelles Spiel** bereit.
+Bestehende Installationen werden beim Update automatisch und **ohne Datenverlust** migriert: Alle bestehenden `unique_id`s, Entitäts-IDs und die bisherige Historie bleiben erhalten und werden automatisch unter einem gemeinsamen Steam-Gerät gruppiert. Die Sensoren *Status* und *Bann-Status* verwenden ab v1.1.x sprachunabhängige Enum-Zustände (`online`, `playing`, `clean`, `banned`, …), die Home Assistant automatisch in der eingestellten Sprache anzeigt; das aktuell gespielte Spiel steht zusätzlich als eigener Sensor **Aktuelles Spiel** bereit.
 
 ---
 
